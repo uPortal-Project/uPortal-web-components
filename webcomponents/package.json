@@ -1,0 +1,39 @@
+{
+  "name": "uportal-web-components-lit",
+  "version": "2.0.0-alpha.1",
+  "private": true,
+  "description": "uPortal's site web components (Lit), built and tested with Vite+",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "check": "vp check",
+    "fix": "vp check --fix",
+    "test": "vp test run --project unit --project \"browser (chromium)\" --coverage",
+    "test:engines": "vp test run --project \"browser (firefox)\" --project \"browser (webkit)\"",
+    "build": "node scripts/build.mjs",
+    "package": "node scripts/package.mjs",
+    "legacy": "node scripts/fetch-legacy.mjs",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@handlebars/parser": "2.2.4",
+    "dompurify": "3.5.2",
+    "lit": "3.3.3",
+    "match-sorter": "8.3.0",
+    "xstate": "5.33.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/node": "22.18.0",
+    "@vitest/browser": "5.1.2",
+    "@vitest/browser-playwright": "5.1.2",
+    "@vitest/coverage-v8": "5.1.2",
+    "@xstate/graph": "3.0.4",
+    "axe-core": "4.14.0",
+    "playwright": "1.66.1",
+    "vite-plus": "1.12.0"
+  },
+  "engines": {
+    "node": "^22.18.0 || ^24.11.0 || >=26.0.0"
+  }
+}

@@ -1,0 +1,48 @@
+import { Catalog } from '../../lib/messages';
+import { STATUS_TEXTS } from '../../lib/status-texts';
+
+/** The esco elements' texts. The `messages` attribute replaces any of the `message.` keys. */
+export const catalog = new Catalog({
+  en: {
+    ...STATUS_TEXTS.en,
+    'message.services.title': 'All services',
+    'message.services.filter': 'Find a service...',
+    'message.services.empty': 'There are no services here.',
+    'message.services.noMatch': 'No service matches.',
+    'message.favorites.add': 'Add to favorites',
+    'message.favorites.remove': 'Remove from favorites',
+    'message.favorites.failed': 'Not saved. Try again.',
+    'message.favorites.title': 'My Favorites',
+    'message.favorites.empty': 'No favorite defined',
+    'message.favorites.previous': 'Previous favorites',
+    'message.favorites.next': 'Next favorites',
+    'message.filter.selectOption': 'All categories',
+    'message.filter.label': 'Category',
+    'message.userInfoPortletUrl.title': 'See my account informations',
+    'message.userChangeEtabUrl.title': 'Select an other organization',
+    'message.buttons.logout': 'Sign out',
+    'message.buttons.menuOpen': 'Menu',
+    'message.buttons.menuClose': 'Close menu',
+  },
+  fr: {
+    ...STATUS_TEXTS.fr,
+    'message.services.title': 'Tous les services',
+    'message.services.filter': 'Rechercher un service...',
+    'message.services.empty': 'Il n’y a pas de service ici.',
+    'message.services.noMatch': 'Aucun service ne correspond.',
+    'message.favorites.add': 'Ajouter aux favoris',
+    'message.favorites.remove': 'Supprimer des favoris',
+    'message.favorites.failed': 'Non enregistré. Réessayez.',
+    'message.favorites.title': 'Mes favoris',
+    'message.favorites.empty': 'Aucun favori défini',
+    'message.favorites.previous': 'Favoris précédents',
+    'message.favorites.next': 'Favoris suivants',
+    'message.filter.selectOption': 'Toutes les catégories',
+    'message.filter.label': 'Catégorie',
+    'message.userInfoPortletUrl.title': 'Voir les informations de mon compte',
+    'message.userChangeEtabUrl.title': "Changer d'établissement",
+    'message.buttons.logout': 'Déconnexion',
+    'message.buttons.menuOpen': 'Menu',
+    'message.buttons.menuClose': 'Fermer le menu',
+  },
+});

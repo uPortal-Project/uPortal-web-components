@@ -205,7 +205,6 @@ $RECYCLE.BIN/
 yarn.lock
 .env.*
 !tsconfig.json
-!@uportal/esco-content-menu/.env
 @uportal/*/dist
 @uportal/*/cjs
 @uportal/*/esm

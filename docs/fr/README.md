@@ -43,7 +43,7 @@ Par exemple, un `example-component` serait chargé en ajoutant
 
 ```html
 <example-component></example-component>
-<script src="node_modules/@uportal/example-component/dist/js/example-component.js"></script>
+<script type="module" src="node_modules/@uportal/example-component/dist/example-component.js"></script>
 ```
 
 ## Composants

@@ -3,7 +3,7 @@
 ## Prérequis
 
 1.  [Git][]
-2.  [Node.js][] 10.9+ (l'utilisation de [NVM][] est recommandée)
+2.  [Node.js][] 24, par exemple avec [fnm][] ou [mise][] (voir [SETUP.md](SETUP.md#nodejs))
 
 ## Installation
 
@@ -11,7 +11,6 @@
 2.  `git clone https://github.com/uPortal-contrib/uPortal-web-components`
 3.  `cd uPortal-web-components`
 4.  `npm ci`
-5.  `npm run bootstrap`
 
 ## Exécution locale d'un composant
 
@@ -40,7 +39,8 @@ Utilisez les commandes suivantes pour construire tous les composants dans uPorta
 comme `-SNAPSHOT` WebJars dans Maven Local.
 
 ```bash
-npm run build
+npm ci && npm run build
+(cd webcomponents && npm ci && npm run build && npm run package)
 ./gradlew installer
 ```
 
@@ -73,4 +73,5 @@ dependencies {
 [git]: https://git-scm.com/download
 [gradle]: https://gradle.org/
 [node.js]: https://nodejs.org/en/download/
-[nvm]: https://github.com/creationix/nvm#readme
+[fnm]: https://github.com/Schniz/fnm#readme
+[mise]: https://mise.jdx.dev/lang/node.html

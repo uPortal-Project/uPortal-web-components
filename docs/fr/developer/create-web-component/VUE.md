@@ -33,18 +33,8 @@
 
 ### Node.js
 
-Si vous n’avez pas de Node installé, il y a plusieurs façons de le faire. Une
-est d’utiliser Node Version Manager ([nvm](https://github.com/creationix/nvm)).
-
-```bash
-curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.0/install.sh | bash
-```
-
-Installer la dernière version LTS (Long Term Support) de Node (actuellement 10.15.1).
-
-```bash
-nvm install node
-```
+Si vous n’avez pas Node.js, [SETUP.md](../SETUP.md#nodejs) explique comment installer la version de ce dépôt avec
+[fnm](https://github.com/Schniz/fnm#readme) ou [mise](https://mise.jdx.dev/lang/node.html).
 
 ### Vue CLI
 

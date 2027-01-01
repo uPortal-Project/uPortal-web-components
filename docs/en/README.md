@@ -43,7 +43,7 @@ For example an `example-component` would be loaded by adding
 
 ```html
 <example-component></example-component>
-<script src="node_modules/@uportal/example-component/dist/js/example-component.js"></script>
+<script type="module" src="node_modules/@uportal/example-component/dist/example-component.js"></script>
 ```
 
 ## Components

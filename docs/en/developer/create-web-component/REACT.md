@@ -16,7 +16,7 @@
 ## Prerequisites
 
 - [Git][]
-- [Node.js][] 10.3+ (using [NVM][] is recommended)
+- [Node.js][] 24, for example with [fnm][] (see [SETUP.md](../SETUP.md#nodejs))
 
 ## Setup
 
@@ -54,6 +54,6 @@ Start a local web server using `npm start` and follow the [react][] guide to cre
 
 [git]: https://git-scm.com/download
 [node.js]: https://nodejs.org/en/download/
-[nvm]: https://github.com/creationix/nvm#readme
+[fnm]: https://github.com/Schniz/fnm#readme
 [react]: https://reactjs.org/
 [styled components]: https://www.styled-components.com/

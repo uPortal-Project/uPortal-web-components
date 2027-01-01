@@ -43,19 +43,25 @@ For example an `example-component` would be loaded by adding
 
 ```html
 <example-component></example-component>
-<script src="node_modules/@uportal/example-component/dist/js/example-component.js"></script>
+<script type="module" src="node_modules/@uportal/example-component/dist/example-component.js"></script>
 ```
 
 ## Components
 
-- [API Template Vue](@uportal/api-template-vue/README.md)
-- [Content Carousel](@uportal/content-carousel/README.md)
-- [Dashboard Carousel](@uportal/dashboard-carousel/README.md)
-- [ESCO Content Menu](@uportal/esco-content-menu/README.md)
-- [Eyebrow User Info](@uportal/eyebrow-user-info/README.md)
-- [Waffle Menu](@uportal/waffle-menu/README.md)
-- [User Profile Menu](@uportal/user-profile-menu/README.md)
+- [Content Carousel](webcomponents/docs/content-carousel.md)
+- [Content Renderer](webcomponents/docs/content-renderer.md)
+- [Dashboard Carousel](webcomponents/docs/dashboard-carousel.md)
+- [ESCO Content Menu](webcomponents/docs/esco-content-menu.md)
+- [Eyebrow User Info](webcomponents/docs/eyebrow-user-info.md)
 - [Grid Carousel](@uportal/grid-carousel/README.md)
+- [Sidebar Nav](webcomponents/docs/sidebar-nav.md)
+- [User Profile Menu](webcomponents/docs/user-profile-menu.md)
+- [Waffle Menu](webcomponents/docs/waffle-menu.md)
+
+All but Grid Carousel are in [webcomponents](webcomponents/README.md), and need no other script on the
+page.
+
+Version 2.0.0 removed `api-template-vue`. Sites that use it stay on 1.40 or supply their own.
 
 ## Utilities
 

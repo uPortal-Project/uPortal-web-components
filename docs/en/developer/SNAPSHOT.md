@@ -22,7 +22,8 @@ Use the following commands to build all components in uPortal-web-components and
 them as `-SNAPSHOT` WebJars in Maven Local.
 
 ```bash
-$ npm run build
+$ npm ci && npm run build
+$ (cd webcomponents && npm ci && npm run build && npm run package)
 $ ./gradlew install
 ```
 

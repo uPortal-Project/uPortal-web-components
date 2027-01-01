@@ -54,18 +54,8 @@
 
 ### Node.js
 
-If you don't have node installed there are several ways to do it. One
-way is to use Node Version Manager ([nvm](https://github.com/creationix/nvm)).
-
-```bash
-curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.0/install.sh | bash
-```
-
-Install the latest Long Term Support (LTS) version of node (currently 10.15.1).
-
-```bash
-nvm install node
-```
+If you don't have Node.js installed, [SETUP.md](../SETUP.md#nodejs) says how to get the version of this repository
+with [fnm](https://github.com/Schniz/fnm#readme) or [mise](https://mise.jdx.dev/lang/node.html).
 
 ### Vue CLI
 

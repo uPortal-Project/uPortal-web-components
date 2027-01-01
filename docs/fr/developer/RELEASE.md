@@ -6,7 +6,7 @@
    - chaque type de livraison va dans une sous-section avec le type comme en-tête
    - après l'écriture du journal des modifications `git add . && git commit -m "docs : update changelog"` `.
    - `git push upstream master`
-3. `npm run build`
+3. `npm ci && npm run build`
    - le build doit avoir lieu avant `publish' parce que cela prend plus de temps que le délai d'attente de 30s.
 4. `lerna version {patch or minor or major}`
    - déterminer le nouveau numéro de version sur la base des messages de livraison non validés

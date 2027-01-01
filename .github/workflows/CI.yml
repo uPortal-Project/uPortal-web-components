@@ -1,35 +1,40 @@
 name: CI
+# The packages in @uportal/, and the commit messages of a pull request. webcomponents.yml tests
+# webcomponents/.
 on:
   push:
     branches: [master]
   pull_request:
     branches: [master]
+permissions:
+  contents: read
 jobs:
   build-and-test:
-    name: '${{ matrix.platform }}: node.js ${{ matrix.node-version }}'
-    strategy:
-      matrix:
-        platform: [ubuntu-latest, windows-2019, macos-latest]
-        node-version: [14]
-    runs-on: ${{ matrix.platform }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
     steps:
       - name: Checkout
-        uses: actions/checkout@v2
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
+          persist-credentials: false
       - name: Set up Node.js
-        uses: actions/setup-node@v2-beta
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: ${{ matrix.node-version }}
+          node-version-file: .node-version
+          cache: npm
+          cache-dependency-path: package-lock.json
       - name: Install
         run: npm ci
-      - name: Bootstrap
-        run: npm run bootstrap
       - name: Lint
         run: npm run lint
       - name: Test
-        run: npm run test
+        run: npm run test:packages
       - name: Build
-        run: npx lerna run build
-      - name: Check Commit Message
-        run: npx commitlint --from HEAD~${{ github.event.pull_request.commits }} --to HEAD
+        run: npm run build
+      - name: Check commit messages
+        if: github.event_name == 'pull_request'
+        run: npx commitlint --from "$BASE" --to "$HEAD"
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}

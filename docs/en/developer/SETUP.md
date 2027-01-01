@@ -3,7 +3,26 @@
 ## Prerequisits
 
 1.  [Git][]
-2.  [Node.js][] 10.9+ (using [NVM][] is recommended)
+2.  [Node.js][] 24, for example with [fnm][] or [mise][] (see below)
+
+## Node.js
+
+_.node-version_ has the version of [Node.js][] for the whole repository. [fnm][] reads it: after its
+[shell setup][fnm shell], run this in the root of the project.
+
+```bash
+fnm install
+fnm use
+```
+
+With `--use-on-cd` in the shell setup, fnm switches by itself when you enter the directory.
+
+[mise][] is an alternative. It reads the file only after you turn that on once:
+
+```bash
+mise settings add idiomatic_version_file_enable_tools node
+mise install
+```
 
 ## Installation
 
@@ -11,7 +30,6 @@
 2.  `git clone https://github.com/uPortal-contrib/uPortal-web-components`
 3.  `cd uPortal-web-components`
 4.  `npm ci`
-5.  `npm run bootstrap`
 
 ## Running a Component Locally
 
@@ -25,4 +43,6 @@
 
 [git]: https://git-scm.com/download
 [node.js]: https://nodejs.org/en/download/
-[nvm]: https://github.com/creationix/nvm#readme
+[fnm]: https://github.com/Schniz/fnm#readme
+[mise]: https://mise.jdx.dev/lang/node.html
+[fnm shell]: https://github.com/Schniz/fnm#shell-setup

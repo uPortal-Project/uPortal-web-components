@@ -27,8 +27,7 @@
   ],
   "source": "src/grid-carousel.js",
   "engines": {
-    "node": "^14.0.0",
-    "npm": "^6.0.0"
+    "node": "^22.18.0 || ^24.11.0 || >=26.0.0"
   },
   "scripts": {
     "dev": "vite",
